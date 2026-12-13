@@ -74,7 +74,7 @@ RUN --mount=type=cache,target=/usr/local/cargo/registry \
 # ---------------------------------------------------------------------------
 # Stage: runtime — alpine + git binary + axgit binary (frontend baked in)
 # ---------------------------------------------------------------------------
-FROM docker.io/library/alpine:3.24 AS runtime
+FROM docker.io/library/alpine:3.25 AS runtime
 
 LABEL org.opencontainers.image.title="axgit" \
       org.opencontainers.image.description="Read-only web frontend for bare Git repositories" \
